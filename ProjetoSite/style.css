@@ -1,0 +1,496 @@
+/*cabeçalhos*/
+body {
+  background-color: #1C1C1C;
+}
+
+header {
+  background-color: #4E2A2A;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+  font-family: 'Bebas Neue', sans-serif;
+  border-radius: 20px;
+}
+
+header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 2rem;
+  color: #A0522D;
+  text-decoration: none;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  border-radius: 20px;
+}
+
+.menu li a {
+  color: #FAF3E0;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+.menu li a:hover {
+  background-color: yellow;
+  color: white;
+}
+
+/*rodapé*/
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #A0522D;
+  background-color: #1c1c1c;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+/*index.html*/
+.titulo-index {
+  text-align: center;
+}
+
+.main-content {
+  display: flex;
+  justify-content: space-between;
+  background-color:#1C1C1C;
+}
+
+.text-area-container{
+  padding-right: 40px;
+  margin-left: 50px;
+}
+
+.texto-hamburgueria h1 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: white;
+  font-family: Lora;
+  margin-top: 100px;
+  
+}
+
+.texto-hamburgueria p {
+  font-size: 18px;
+  color: white;
+  font-family: Lora;
+}
+
+.texto-hamburgueria button {
+  padding: 5px 15px;
+  font-size: 20px;
+  cursor: pointer;
+  text-align: none;
+  border-radius: 10px;
+}
+
+.button {
+  text-decoration: none;
+  color: #ffff;
+  border: 1px solid #ffff;
+  border-radius: 5px;
+  padding: 4px;
+  font-size: 23px;
+}
+
+.button:hover {
+  background-color: #4e4949;
+}
+
+.b-position {
+  display: flex;
+  justify-content: end;
+}
+
+.image-area {
+  flex: 1;
+  text-align: center;
+}
+
+.texto-hamburgueria-container {
+  display: flex;
+  align-items: center;
+}
+
+.image-area img {
+  max-width: 100%;
+  height: 100%;
+}
+
+/*cardapio.html*/
+.menu-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff8f0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+/*itens do cardapio*/
+.hamburguer-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.burger-item:last-child {
+  border-bottom: none;
+}
+
+.hamburguer-imagem {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 30px;
+  flex-shrink: 0;
+}
+
+.hamburguer-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.hamburguer-name {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #e67e22;
+}
+
+.hamburguer-descrição {
+  font-size: 0.95em;
+  color: #555;
+}
+
+.hamburguer-preco {
+  font-weight: bold;
+  color: #27ae60;
+ 
+}
+
+/*sobre.html*/
+.sobre-nos {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: #fff3e6;
+  border-radius: 12px;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: justify;
+}
+
+.sobre-nos h2 {
+  color: #d35400;
+  margin-bottom: 20px;
+  font-size: 2em;
+  text-align: center;
+}
+
+.sobre-nos p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  font-size: 1.05em;
+}
+
+.sobre-nos img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 30px auto 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+/*unidades*/
+.unidades {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: #fff3e6;
+  border-radius: 12px;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.unidades h2 {
+  color: #d35400;
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+
+/* Estilização da tabela */
+.unidades table {
+  width: 100%;
+  margin: 0 auto;
+}
+
+
+.unidades td {
+  padding: 12px 20px;
+  font-size: 1.1em;
+  text-align: center;
+}
+
+
+.unidades th {
+  background-color: #d35400;
+  color: white;
+  border-radius: 8px 8px 0 0;
+  padding: 12px 20px;
+  font-size: 1.1em;
+  text-align: center;
+}
+
+
+.unidades tr {
+  background-color: #ffe9d6;
+}
+
+/*avaliações*/
+.avaliacoes {
+  max-width: 1300px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff3e6;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.avaliacoes-titulo {
+  text-align: center;
+  font-size: 2em;
+  color: #d35400;
+  margin-bottom: 30px;
+}
+
+.avaliacoes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.avaliacao {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cliente-nome {
+  font-size: 1.2em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.comentario {
+  font-size: 1em;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.estrelas {
+  font-size: 1.2em;
+  color: #f39c12;
+}
+
+/*contato*/
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vb;
+  background-color: #1C1C1C;
+}
+
+.form-container {
+  background: white;
+  max-width: 500px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 32px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: none;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2f2d2d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: red;
+}
+
+/*tela para celular  */
+@media (max-width: 600px) {
+
+  /* cabeçalho */
+  header .container {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* index.html */
+  .main-content, .text-area-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .text-area {
+    margin: 20px 10px;
+    padding-right: 0;
+  }
+
+  .image-area img {
+    max-width: 90%;
+    height: auto;
+  }
+
+  /* cardapio.html */
+  .burger-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .burger-image {
+    margin: 0 0 15px 0;
+  }
+
+  /* avaliacoes.html */
+  .avaliacoes-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .avaliacao {
+    width: 90%;
+  }
+
+  /* contato.html */
+  .form-wrapper {
+    padding: 10px;
+  }
+
+  .form-container {
+    width: 95%;
+  }
+}
+
+/*Tela para tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+
+  /* Cabeçalho  */
+  .menu {
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* index.html */
+  .main-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .text-area {
+    margin: 20px;
+    padding-right: 0;
+  }
+
+  .image-area img {
+    max-width: 80%;
+    height: auto;
+  }
+
+  /* cardapio.html */
+  .burger-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .burger-image {
+    margin: 0 0 15px 0;
+  }
+
+  /* avaliacoes.html */
+  .avaliacoes-container {
+    justify-content: center;
+  }
+
+  .avaliacao {
+    width: 80%;
+  }
+
+  /* contato.html */
+  .form-container {
+    width: 90%;
+  }
+}
