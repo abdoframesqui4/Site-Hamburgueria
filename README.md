@@ -5,8 +5,8 @@ Um site moderno e responsivo desenvolvido para representar uma hamburgueria arte
 ---
 
 ## 🚀 Tecnologias utilizadas
-- **HTML5
-- **CSS3
+- HTML5
+- CSS3
 
 O projeto foi construído sem o uso de frameworks, utilizando CSS puro com media queries para garantir uma ótima experiência visual em todos os dispositivos.
 
